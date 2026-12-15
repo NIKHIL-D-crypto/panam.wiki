@@ -27,6 +27,9 @@ You can use it to:
 - Manage repeating expenses and upcoming bills.
 - Keep track of credit and debit cards.
 - Create backups and export records.
+- Cash and Bank / UPI represent money available to spend.
+- Savings is tracked separately.
+- Panam records transactions manually; it does not connect to bank accounts or automatically fetch UPI transactions.
 
 Start using Panam
 
