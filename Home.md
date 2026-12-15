@@ -6,7 +6,7 @@ Panam is a local-first personal money tracker for adults. It helps you record mo
 
 Your money, made clearer.
 
-Quick links
+### Quick links
 
 - [Getting Started](Getting-Started)
 - [Features](Features)
@@ -14,11 +14,11 @@ Quick links
 - [Privacy and Data](Privacy-and-Data)
 - [Frequently Asked Questions](Frequently-Asked-Questions)
 
-About Panam
+### About Panam
 
 Panam is designed to make everyday money tracking straightforward.
 
-You can use it to:
+### You can use it to:
 
 - Record income and expenses.
 - Track cash, bank/UPI and savings separately.
@@ -31,14 +31,14 @@ You can use it to:
 - Savings is tracked separately.
 - Panam records transactions manually; it does not connect to bank accounts or automatically fetch UPI transactions.
 
-Start using Panam
+### Start using Panam
 
 - [Open Panam](https://nikhil-d-crypto.github.io/panam/) — use the application.
 - [Source code](https://github.com/NIKHIL-D-crypto/panam) — explore the project on GitHub.
 
 No account or bank connection is required. Your records are stored in your browser on your device.
 
-About this documentation
+### About this documentation
 
 This Wiki explains how to use Panam, understand its features, manage your data, and troubleshoot common questions.
 
