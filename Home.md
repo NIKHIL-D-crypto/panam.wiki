@@ -33,8 +33,8 @@ You can use it to:
 
 Start using Panam
 
-- "Open Panam" (https://nikhil-d-crypto.github.io/panam/) — use the application.
-- "Source code" (https://github.com/NIKHIL-D-crypto/panam) — explore the project on GitHub.
+- [Open Panam](https://nikhil-d-crypto.github.io/panam/) — use the application.
+- [Source code](https://github.com/NIKHIL-D-crypto/panam) — explore the project on GitHub.
 
 No account or bank connection is required. Your records are stored in your browser on your device.
 
@@ -42,7 +42,7 @@ About this documentation
 
 This Wiki explains how to use Panam, understand its features, manage your data, and troubleshoot common questions.
 
-If you find a bug or have an improvement suggestion, you can share it through the repository's "Discussions" (https://github.com/NIKHIL-D-crypto/panam/discussions).
+If you find a bug or have an improvement suggestion, you can share it through the repository's [Discussions](https://github.com/NIKHIL-D-crypto/panam/discussions).
 
 ---
 
