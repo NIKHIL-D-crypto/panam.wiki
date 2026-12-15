@@ -1,6 +1,6 @@
 # Panam Wiki
 
-Welcome to the official documentation for Panam (പണം).
+## Welcome to the official documentation for Panam (പണം).
 
 Panam is a local-first personal money tracker for adults. It helps you record money coming in and going out, keep track of cash, bank/UPI and savings separately, and understand your monthly spending.
 
