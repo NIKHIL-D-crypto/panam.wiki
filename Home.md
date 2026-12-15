@@ -8,11 +8,11 @@ Your money, made clearer.
 
 Quick links
 
-- Getting Started (Getting-Started)
-- "Features" (Features)
-- "Backup & Restore" (Backup-and-Restore)
-- "Privacy & Data" (Privacy-and-Data)
-- "Frequently Asked Questions" (Frequently-Asked-Questions)
+- [Getting Started](Getting-Started)
+- [Features](Features)
+- [Backup and Restore](Backup-and-Restore)
+- [Privacy and Data](Privacy-and-Data)
+- [Frequently Asked Questions](Frequently-Asked-Questions)
 
 About Panam
 
