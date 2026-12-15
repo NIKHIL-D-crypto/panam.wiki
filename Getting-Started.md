@@ -64,10 +64,11 @@ To move money into savings:
 
 Once your basic setup is complete, explore:
 
-- Repeating expenses: Manage recurring bills, subscriptions and instalments.
+- Repeating expenses: They are added on their due date when the user opens Panam. Don't describe them as background-scheduled transactions.
 - Wallet and cards: Keep track of credit and debit cards.
 - Budgets: Monitor your monthly and category spending limits.
 - Backup: Save, share and restore your financial records.
+- Backup reminders: Backup reminders are reminders to create a backup, not automatic cloud backups.
 - Comfort: Adjust text size, contrast and animations.
 
 7. Keep your data safe
