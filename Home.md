@@ -8,7 +8,7 @@ Your money, made clearer.
 
 Quick links
 
-- "Getting Started" (Getting-Started)
+- Getting Started (Getting-Started)
 - "Features" (Features)
 - "Backup & Restore" (Backup-and-Restore)
 - "Privacy & Data" (Privacy-and-Data)
